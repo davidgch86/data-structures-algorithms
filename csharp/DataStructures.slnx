@@ -1,0 +1,59 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/AppendixA.Examples/AppendixA.Examples.csproj" />
+    <Project Path="examples/Chapter01.Examples/Chapter01.Examples.csproj" />
+    <Project Path="examples/Chapter02.Examples/Chapter02.Examples.csproj" />
+    <Project Path="examples/Chapter03.Examples/Chapter03.Examples.csproj" />
+    <Project Path="examples/Chapter04.Examples/Chapter04.Examples.csproj" />
+    <Project Path="examples/Chapter05.Examples/Chapter05.Examples.csproj" />
+    <Project Path="examples/Chapter06.Examples/Chapter06.Examples.csproj" />
+    <Project Path="examples/Chapter07.Examples/Chapter07.Examples.csproj" />
+    <Project Path="examples/Chapter08.Examples/Chapter08.Examples.csproj" />
+    <Project Path="examples/Chapter09.Examples/Chapter09.Examples.csproj" />
+    <Project Path="examples/Chapter10.Examples/Chapter10.Examples.csproj" />
+    <Project Path="examples/Chapter11.Examples/Chapter11.Examples.csproj" />
+    <Project Path="examples/Chapter12.Examples/Chapter12.Examples.csproj" />
+    <Project Path="examples/Chapter13.Examples/Chapter13.Examples.csproj" />
+    <Project Path="examples/Chapter14.Examples/Chapter14.Examples.csproj" />
+    <Project Path="examples/Chapter15.Examples/Chapter15.Examples.csproj" />
+    <Project Path="examples/Chapter16.Examples/Chapter16.Examples.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AppendixA/AppendixA.csproj" />
+    <Project Path="src/Chapter01/Chapter01.csproj" />
+    <Project Path="src/Chapter02/Chapter02.csproj" />
+    <Project Path="src/Chapter03/Chapter03.csproj" />
+    <Project Path="src/Chapter04/Chapter04.csproj" />
+    <Project Path="src/Chapter05/Chapter05.csproj" />
+    <Project Path="src/Chapter06/Chapter06.csproj" />
+    <Project Path="src/Chapter07/Chapter07.csproj" />
+    <Project Path="src/Chapter08/Chapter08.csproj" />
+    <Project Path="src/Chapter09/Chapter09.csproj" />
+    <Project Path="src/Chapter10/Chapter10.csproj" />
+    <Project Path="src/Chapter11/Chapter11.csproj" />
+    <Project Path="src/Chapter12/Chapter12.csproj" />
+    <Project Path="src/Chapter13/Chapter13.csproj" />
+    <Project Path="src/Chapter14/Chapter14.csproj" />
+    <Project Path="src/Chapter15/Chapter15.csproj" />
+    <Project Path="src/Chapter16/Chapter16.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AppendixA.Tests/AppendixA.Tests.csproj" />
+    <Project Path="tests/Chapter01.Tests/Chapter01.Tests.csproj" />
+    <Project Path="tests/Chapter02.Tests/Chapter02.Tests.csproj" />
+    <Project Path="tests/Chapter03.Tests/Chapter03.Tests.csproj" />
+    <Project Path="tests/Chapter04.Tests/Chapter04.Tests.csproj" />
+    <Project Path="tests/Chapter05.Tests/Chapter05.Tests.csproj" />
+    <Project Path="tests/Chapter06.Tests/Chapter06.Tests.csproj" />
+    <Project Path="tests/Chapter07.Tests/Chapter07.Tests.csproj" />
+    <Project Path="tests/Chapter08.Tests/Chapter08.Tests.csproj" />
+    <Project Path="tests/Chapter09.Tests/Chapter09.Tests.csproj" />
+    <Project Path="tests/Chapter10.Tests/Chapter10.Tests.csproj" />
+    <Project Path="tests/Chapter11.Tests/Chapter11.Tests.csproj" />
+    <Project Path="tests/Chapter12.Tests/Chapter12.Tests.csproj" />
+    <Project Path="tests/Chapter13.Tests/Chapter13.Tests.csproj" />
+    <Project Path="tests/Chapter14.Tests/Chapter14.Tests.csproj" />
+    <Project Path="tests/Chapter15.Tests/Chapter15.Tests.csproj" />
+    <Project Path="tests/Chapter16.Tests/Chapter16.Tests.csproj" />
+  </Folder>
+</Solution>

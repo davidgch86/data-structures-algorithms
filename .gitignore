@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+uv.lock
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+
+# Editores
+.vscode/
+.idea/
+.DS_Store
